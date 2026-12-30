@@ -1,0 +1,11 @@
+Package: com.wechatcloudbackup
+Name: 聊天记录云备份
+Description: 注入后自动显示微信原生云备份入口
+Maintainer: WeChatCloudBackup contributors
+Author: WeChatCloudBackup contributors
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.0-0
+Installed-Size: 72
+
